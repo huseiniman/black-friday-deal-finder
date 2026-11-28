@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday Deals 2026</title>
+<meta name="description" content="49 verified Black Friday deals from 11 US stores. Every price checked at the store, with a verdict on whether the discount is real.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">
+      <h1><span class="paw">DealHound</span> Black Friday 2026</h1>
+    </div>
+    <p class="tagline">Real deals only. Every price was checked at the store — no inflated "was" prices, no fake markdowns.</p>
+    <p class="updated">Prices last checked 28 Nov 2026 (WIB). Sale prices can change or sell out — always confirm the price on the store page before you buy.</p>
+  </div>
+</header>
+
+<section class="stats" aria-label="Deal statistics">
+  <div class="stat"><span class="num" id="stat-deals">–</span><span class="lbl">Verified deals</span></div>
+  <div class="stat"><span class="num" id="stat-avg">–</span><span class="lbl">Average discount</span></div>
+  <div class="stat"><span class="num" id="stat-big">–</span><span class="lbl">Biggest discount</span></div>
+  <div class="stat"><span class="num" id="stat-stores">–</span><span class="lbl">Stores covered</span></div>
+</section>
+
+<div class="controls">
+  <input type="search" id="search" placeholder="Search deals — headphones, LEGO, TV…" aria-label="Search deals">
+  <div class="field">
+    <label for="cat">Category</label>
+    <select id="cat">
+      <option value="all">All categories</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="store">Store</label>
+    <select id="store">
+      <option value="all">All stores</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="off">Discount</label>
+    <select id="off">
+      <option value="all">Any discount</option>
+      <option value="30">30% off or more</option>
+      <option value="50">50% off or more</option>
+      <option value="70">70% off or more</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="sort">Sort by</label>
+    <select id="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="cheap">Cheapest first</option>
+      <option value="pricey">Most expensive first</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </div>
+</div>
+
+<p class="result-count" id="count" aria-live="polite"></p>
+
+<main class="grid" id="grid"></main>
+
+<section class="method" id="method">
+  <div class="method-box">
+    <h2>How we check prices</h2>
+    <p>Black Friday is full of fake markdowns — a "was" price nobody ever paid. We only list a deal when the sale price checks out:</p>
+    <ul>
+      <li><strong>Read at the store.</strong> Every price was read on the store's own product page, or in a deals roundup that names the store and the exact price. The source for each deal is linked in its detail view.</li>
+      <li><strong>Checked twice.</strong> Prices were first gathered on 28 Nov 2026 at 08:00 WIB, then re-checked at 08:30 WIB for the biggest discounts and doorbusters. Each card shows its own check time.</li>
+      <li><strong>Inflated "was" prices rejected.</strong> Deals were dropped when the store's "was" price did not match the real regular price, or when the item was out of stock. One deal in this guide was removed for exactly that reason.</li>
+      <li><strong>Real store links only.</strong> Every "Lihat di [Toko]" button goes to the store's own product page, or to that store's search page for the product — never to a roundup article.</li>
+    </ul>
+    <div class="verdict-key">
+      <div><span class="badge GENUINE">GENUINE</span> A real low: the sale price beats the usual price by a wide margin and matches the lowest price we could find anywhere.</div>
+      <div><span class="badge GOOD">GOOD</span> A solid saving off the store's regular price — worth buying if you already wanted it.</div>
+      <div><span class="badge WEAK">WEAK</span> A small cut, or the discount is mostly about availability, not price. Buy it for the product, not the deal.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  DealHound — an independent Black Friday deal finder. Prices change fast during Black Friday; always confirm the price on the store page before buying. DealHound is not affiliated with any store listed here.
+</footer>
+
+<dialog class="detail" id="detail">
+  <div class="detail-body">
+    <h2 id="d-title"></h2>
+    <div class="checked-line" id="d-meta"></div>
+    <div class="price-row">
+      <span class="sale" id="d-sale"></span>
+      <span class="usual" id="d-usual"></span>
+      <span class="off" id="d-off"></span>
+    </div>
+    <div class="save" id="d-save"></div>
+    <p><span class="badge GENUINE" id="d-badge"></span></p>
+    <p id="d-blurb"></p>
+    <p class="why" id="d-why"></p>
+    <p id="d-checked"></p>
+    <div class="detail-actions">
+      <a class="store-btn" id="d-link" href="#" target="_blank" rel="noopener">Lihat di toko &nearr;</a>
+      <button class="close-btn" id="d-close" type="button">Close</button>
+    </div>
+    <p><a class="source-link" id="d-source" href="#" target="_blank" rel="noopener">Price source</a></p>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
